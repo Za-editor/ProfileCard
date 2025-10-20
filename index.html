@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card – Fawas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <article data-testid="test-profile-card" class="profile-card">
+      <figure class="avatar">
+        <img
+          src="/assets/WhatsApp Image 2025-07-26 at 23.18.05.jpeg"
+          alt="Profile photo of Tajudeen Fawas Ayinde"
+          data-testid="test-user-avatar"
+        />
+      </figure>
+
+      <div class="card-content">
+        <header>
+          <h2 data-testid="test-user-name">
+            Tajudeen Fawas Ayinde
+            <span class="verified" title="Verified">✔️</span>
+          </h2>
+        </header>
+
+        <p data-testid="test-user-bio">
+          Front-End Developer & GIS Analyst who focuses on clean, responsive
+          design and creative problem-solving.
+        </p>
+
+        <p class="time">
+          <small></small>
+          <span id="currentTime" data-testid="test-user-time"></span>
+        </p>
+
+        <nav
+          data-testid="test-user-social-links"
+          aria-label="Social links"
+          class="social-links"
+        >
+          <a
+            data-testid="test-user-social-github"
+            href="https://github.com/Za-editor"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            data-testid="test-user-social-linkedin"
+            href="https://www.linkedin.com/in/fawas-tajudeen"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <a
+            data-testid="test-user-social-portfolio"
+            href="https://fawaz-tj.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Portfolio</a
+          >
+        </nav>
+
+        <section data-testid="test-user-hobbies" class="info-section">
+          <h3>Hobbies</h3>
+          <ul>
+            <li>Coding creative web projects</li>
+            <li>Exploring GIS mapping</li>
+            <li>Listening to music</li>
+          </ul>
+        </section>
+
+        <section data-testid="test-user-dislikes" class="info-section">
+          <h3>Dislikes</h3>
+          <ul>
+            <li>Unclear documentation</li>
+            <li>Poor UI accessibility</li>
+            <li>Unnecessary complexity</li>
+          </ul>
+        </section>
+
+        <div class="stats">
+          <div><strong>35</strong><span>Posts</span></div>
+          <div><strong>15</strong><span>Projects</span></div>
+          <button class="follow-btn">Follow +</button>
+        </div>
+      </div>
+    </article>
+
+    <script src="index.js"></script>
+  </body>
+</html>
